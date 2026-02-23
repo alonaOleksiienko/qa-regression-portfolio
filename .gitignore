@@ -1,0 +1,12 @@
+.DS_Store
+.venv/
+__pycache__/
+.pytest_cache/
+
+allure-report/
+allure-results/
+allure-results-negative/
+allure-results-positive/
+
+*.log
+*.pid
